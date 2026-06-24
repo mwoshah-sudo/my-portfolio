@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- الهيدر (رأس الصفحة) -->
+    <div class="header">
+        <!-- حط اسمك هنا بدال Ahmed Ali لو حابب -->
+        <h1>Mohamed Ayman Mohi El-Din Washah</h1>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- قسم الـ Hero (المقدمة) -->
+    <div class="section hero">
+        <!-- هنا عدلنا الرابط عشان يقرأ الصورة مباشرة زي ما إنت حاططها -->
+        <img src="image.jpeg" alt="Profile Photo">
+        <h2>Hello, I'm Mohamed Ayman Mohi El-Din Washah</h2>
+        <h3>Web Development Student</h3>
+        <p>I am learning how to build simple websites using HTML and CSS.</p>
+    </div>
+
+    <!-- 1) قسم About Me -->
+    <div class="section" id="about">
+        <h2>About Me</h2>
+        <p>I am a student of computer science. I enjoy learning <strong>new things</strong> and turning ideas into <mark>real websites</mark>. I like clean designs and writing code.</p>
+        <blockquote>"The expert in anything was once a beginner."</blockquote>
+    </div>
+
+    <!-- 2) قسم My Skills -->
+    <div class="section" id="skills">
+        <h2>My Skills</h2>
+        <ul class="skills-list">
+            <li>HTML - 90%</li>
+            <li>CSS - 75%</li>
+            <li>Git & GitHub - 70%</li>
+        </ul>
+    </div>
+
+    <!-- 3) قسم My Projects -->
+    <div class="section" id="projects">
+        <h2>My Projects</h2>
+        <div class="project-card">
+            <h3>Personal Website</h3>
+            <p>A simple personal website built with HTML and CSS.</p>
+            <a href="#">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3>Campus Page</h3>
+            <p>A static webpage about my university using HTML.</p>
+            <a href="#">View Project</a>
+        </div>
+    </div>
+
+    <!-- 4) قسم Contact Me -->
+    <div class="section" id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Subject">
+
+            <label for="message">Your Message</label>
+            <textarea id="message" rows="4" placeholder="Write your message here..."></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <!-- الفوتر (أسفل الصفحة) -->
+    <div class="footer">
+        <p>&copy; 2026 Ahmed Ali. All rights reserved.</p>
+    </div>
+
+</body>
+</html>

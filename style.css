@@ -1,0 +1,128 @@
+body {
+    background-color: #f4f7fb;
+    color: #102040;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Header style */
+.header {
+    background-color: #3157c9;
+    color: white;
+    padding: 25px;
+}
+.header h1 {
+    font-size: 36px;
+}
+.header a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* General section style */
+.section {
+    background-color: white;
+    padding: 30px;
+    margin: 15px;
+    border: 1px solid #d9e2f3;
+    border-radius: 12px;
+}
+
+/* Hero section */
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+}
+.hero h2 {
+    font-size: 30px;
+    color: #102040;
+}
+.hero h3 {
+    color: #3157c9;
+}
+
+/* تنسيق قسم About Me والاقتباس */
+blockquote {
+    font-style: italic;
+    color: #555;
+    background-color: #f9f9f9;
+    border-left: 5px solid #3157c9;
+    padding: 10px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+/* تنسيق قسم المهارات */
+.skills-list {
+    list-style-type: none;
+    padding: 0;
+}
+.skills-list li {
+    background-color: #e9effd;
+    margin: 10px auto;
+    padding: 10px;
+    width: 50%;
+    border-radius: 8px;
+    color: #102040;
+    font-weight: bold;
+}
+
+/* تنسيق قسم المشاريع */
+.project-card {
+    background-color: #f8fafd;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 8px;
+    width: 70%;
+}
+.project-card a {
+    color: #3157c9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* تنسيق قسم الـ Form */
+#contact form {
+    width: 60%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#contact label {
+    display: block;
+    margin-top: 10px;
+    color: #102040;
+    font-weight: bold;
+}
+
+#contact input, #contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#contact button {
+    background-color: #3157c9;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+/* تنسيق الفوتر */
+.footer {
+    background-color: #102040;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
